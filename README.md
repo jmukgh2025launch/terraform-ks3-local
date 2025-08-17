@@ -1,0 +1,51 @@
+# Local Kubernetes with Terraform + K3s
+
+This project provisions a local Ubuntu VM with Vagrant and installs a lightweight Kubernetes cluster using K3s — all via Terraform.
+
+## How to Run
+
+1. Install Vagrant, VirtualBox, Terraform
+2. Run `vagrant up`
+3. Run `terraform apply`
+4. SSH into the VM and check Kubernetes:
+   ```bash
+   vagrant ssh
+   kubectl get nodes
+   #Or: sudo kubectl get nodes
+   ```
+
+# Project main steps recap
+
+1. Vagrant: Creates the VM
+2. Terraform: Automates provisioning in VM
+3. K3s: Becomes the running Kubernetes cluster inside the VM
+
+## Project proof shots
+
+### Original "vagrant up" ran from this Vagrantfile
+
+![Original "vagrant up" ran from this Vagrantfile](images/original-Vagrantfile.png)
+
+### Updated Vagrantfile with Static IP to avoid multiple host-only adapter/DHCP conflict
+
+![Updated Vagrantfile with Static IP to avoid multiple host-only adapter/DHCP conflict](images/updated-Vagrantfile.png)
+
+### Comments on main.tf file regarding correct IdentityFile & port after running "vagrant-ssh-config" (remove when needed before initializing Terraform)
+
+![Comments on main.tf file regarding correct IdentityFile & port after running "vagrant-ssh-config" (remove when needed before initializing Terraform)](images/terraform-key-port-change.png)
+
+### Terraform applied
+
+![Terraform applied](images/terraform-apply.png)
+
+### SSH into VM
+
+![SSH into VM](images/vagrant-ssh.png)
+
+### Checked Kubernetes running inside VM
+
+![Checked Kubernetes running inside VM](images/sudo-kubectl-get-nodes.png)
+
+### Vagrant VM destroyed confirmation
+
+![Vagrant VM destroyed confirmation](images/Vagrant-VM-destroyed-confirmed.png)
