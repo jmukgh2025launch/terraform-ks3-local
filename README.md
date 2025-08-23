@@ -49,3 +49,32 @@ This project provisions a local Ubuntu VM with Vagrant and installs a lightweigh
 ### Vagrant VM destroyed confirmation
 
 ![Vagrant VM destroyed confirmation](images/Vagrant-VM-destroyed-confirmed.png)
+
+
+# ✅ Project recap features
+
+## 1. Infrastructure-as-Code with Terraform
+
+-Defined a VM as code and used provisioners to bootstrap it.
+
+-Showcases IaC skills and automation.
+
+## 2. Local Cloud Environment with Vagrant + VirtualBox
+
+-Created a disposable, reproducible Ubuntu VM.
+
+-Avoided paid cloud services (AWS, Azure, GCP).
+
+## 3. Kubernetes with K3s
+
+-Installed a lightweight Kubernetes distribution inside the VM.
+
+-Verified the cluster works with kubectl get nodes.
+
+## 4. GitHub Project
+
+-Committed your Terraform configs + Vagrantfile.
+
+-Added .gitignore to keep it clean.
+
+-Repo now published onto GitHub.
