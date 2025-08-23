@@ -78,3 +78,17 @@ This project provisions a local Ubuntu VM with Vagrant and installs a lightweigh
 -Added .gitignore to keep it clean.
 
 -Repo now published onto GitHub.
+
+# 🐞 Issues & Fixes Recap
+
+## SSH Key/IdentityFile issue →
+
+-Fixed by pointing Terraform to correct Vagrant private key.
+
+## Port mismatch (22 vs 2222) →
+
+-Fixed by checking with vagrant ssh-config and updating Terraform.
+
+## Permission denied on kubeconfig →
+
+-Fixed by running sudo kubectl get nodes (or copying kubeconfig to ~/.kube/config).
